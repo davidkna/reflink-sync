@@ -5,7 +5,7 @@ authors = ["David Knaack <davidkna@users.noreply.github.com>"]
 edition = "2021"
 
 [dependencies]
-clap = { version = "4.5.43", features = ["derive"] }
-reflink = { package = "reflink-copy", version = "^0.1.30" }
+clap = { version = "4.6.10", features = ["derive"] }
+reflink = { package = "reflink-copy", version = "^0.1.34" }
 same-file = "1.0.6"
-walkdir = "2.5.0"
+walkdir = "3.1.0"
